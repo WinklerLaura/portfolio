@@ -416,7 +416,9 @@ export const skills = [
       "TensorFlow",
       "Keras",
       "OpenAI API",
-      "LLM integration"
+      "LLM integration",
+      "GitHub Copilot",
+      "Claude Code"
     ]
   },
   {
