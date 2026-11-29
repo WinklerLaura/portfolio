@@ -390,7 +390,7 @@ export const background = [
     "where": "Universities of Strasbourg & Freiburg"
   },
   {
-    "when": "2023 – 2025",
+    "when": "2022 – 2025",
     "title": "Frontend Developer & Research Engineer",
     "where": "CogVis, Vienna"
   }
