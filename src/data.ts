@@ -65,7 +65,7 @@ export const projects: Project[] = [
   {
     "id": "p-cogvis",
     "badge": "Product & Frontend",
-    "meta": "HealthTech · Feb 2023 – Jun 2025",
+    "meta": "HealthTech · Jul 2022 – Jun 2025",
     "title": "cogvisAI: interfaces for safer care",
     "teaser": "Frontend for a fall detection system used in 200+ care facilities across Europe.",
     "slides": [
@@ -105,7 +105,7 @@ export const projects: Project[] = [
       }
     ],
     "detail": {
-      "meta": "HealthTech · Feb 2023 – Jun 2025",
+      "meta": "HealthTech · Jul 2022 – Jun 2025",
       "paragraphs": [
         "Staff in care homes can’t be in every room at once. cogvisAI detects falls with depth sensors and alerts staff right away. It's used in more than 200 care facilities and hospitals across Europe. Together with designers and developers from the agency bitperfect, I designed and built the frontend, making complex sensor data and alarms clear enough for nursing staff to act on quickly."
       ],
@@ -390,7 +390,7 @@ export const background = [
     "where": "Universities of Strasbourg & Freiburg"
   },
   {
-    "when": "2023 – 2025",
+    "when": "2022 – 2025",
     "title": "Frontend Developer & Research Engineer",
     "where": "CogVis, Vienna"
   }
@@ -416,7 +416,9 @@ export const skills = [
       "TensorFlow",
       "Keras",
       "OpenAI API",
-      "LLM integration"
+      "LLM integration",
+      "GitHub Copilot",
+      "Claude Code"
     ]
   },
   {
